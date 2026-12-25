@@ -20,27 +20,27 @@ window.DZX = {
   },
 
   logos: {
-    netease:'logo-netease.png', qq:'logo-qq.jpg', qishui:'logo-qishui.jpg',
+    netease:'logo-netease.webp', qq:'logo-qq.jpg', qishui:'logo-qishui.jpg',
     coach:'brand-coach.png', on:'brand-on.png'
   },
 
   /* 照片墙展示三组封面，点击封面查看同组照片 */
   group: [
     { label:'REDwave Stage', names:'范晓萱', photos:[
-      ['guest-fan-1.jpg','邓泽西与范晓萱 · REDwave Stage'],
-      ['guest-fan-2.jpg','REDwave Stage · 现场全景'],
-      ['redwave-group.jpg','REDwave Stage 第一期 · 北京站合影 · 美丽唱片']
+      ['guest-fan-1.webp','邓泽西与范晓萱 · REDwave Stage'],
+      ['guest-fan-2.webp','REDwave Stage · 现场全景'],
+      ['redwave-group.webp','REDwave Stage 第一期 · 北京站合影 · 美丽唱片']
     ] },
     { label:'一打歌儿', names:'Alexia', photos:[
-      ['guest-alexia-1.jpg','邓泽西与 Alexia · 一打歌儿'],
-      ['guest-alexia-2.jpg','邓泽西与 Alexia · 瀑布前的合唱']
+      ['guest-alexia-1.webp','邓泽西与 Alexia · 一打歌儿'],
+      ['guest-alexia-2.webp','邓泽西与 Alexia · 瀑布前的合唱']
     ] },
     { label:'巡演嘉宾', names:'汉堡黄、h3r3', photos:[
-      ['guest-hamburg-1.jpg','巡演 · 与汉堡黄合唱'],
-      ['guest-hamburg-2.jpg','巡演 · 与汉堡黄同台'],
-      ['guest-hamburg-3.jpg','巡演 · 汉堡黄与团队后台合影'],
-      ['guest-hamburg-4.jpg','巡演 · 与汉堡黄及观众合影'],
-      ['guest-h3r3.jpg','巡演 · 与 h3r3 及观众合影']
+      ['guest-hamburg-1.webp','巡演 · 与汉堡黄合唱'],
+      ['guest-hamburg-2.webp','巡演 · 与汉堡黄同台'],
+      ['guest-hamburg-3.webp','巡演 · 汉堡黄与团队后台合影'],
+      ['guest-hamburg-4.webp','巡演 · 与汉堡黄及观众合影'],
+      ['guest-h3r3.webp','巡演 · 与 h3r3 及观众合影']
     ] }
   ],
 
@@ -70,7 +70,7 @@ window.DZX = {
     soda: {
       tag:'音乐节', title:'武汉汽水音乐节', short:'汽水音乐节',
       meta:['2026.05.30','武汉 · INTIME 音乐公园','15:05–15:45'],
-      venueShort:'武汉 · INTIME', sidePhoto:'soda-jersey.jpg', poster:'music-fest.jpg', lineup:'lineup-soda.jpg', ratio:1772 / 2364,
+      venueShort:'武汉 · INTIME', sidePhoto:'soda-jersey.jpg', poster:'music-fest.jpg', lineup:'lineup-soda.webp', ratio:1772 / 2364,
       desc:'汽水音乐 × 抖音音乐节武汉站首日，邓泽西在龟山脚下的 INTIME 音乐公园登台。',
       photoLabel:'音乐节现场',
       photos:['soda-jersey.jpg','soda-crowd.jpg','soda-tower.jpg'],
@@ -88,16 +88,16 @@ window.DZX = {
     wuzhen: {
       tag:'戏剧节', title:'哔哩哔哩 × 乌镇戏剧节「夜游神」', short:'夜游神',
       meta:['2026.10.22','乌镇西栅运河路 1 号','21:50–22:20'],
-      poster:'poster-wuzhen.jpg', lineup:'lineup-wuzhen.jpg', ratio:1080 / 1920,
+      poster:'poster-wuzhen.webp', lineup:'lineup-wuzhen.jpg', ratio:1080 / 1920,
       desc:'第十三届乌镇戏剧节「新世代之夜」，邓泽西与闵原、橘子海、海龟先生同场，登上「夜游神」音乐现场。',
-      photos:['wuzhen-stage.png'],
-      captions:{'wuzhen-stage.png':'乌镇戏剧节「夜游神」 · 邓泽西手举蘑菇灯演唱'},
+      photos:['wuzhen-stage.webp'],
+      captions:{'wuzhen-stage.webp':'乌镇戏剧节「夜游神」 · 邓泽西手举蘑菇灯演唱'},
       videos:[
         { t:'邓泽西 · 夜游神现场', s:'抖音 · 成都娱乐帮 · 01:57', cover:'wuzhen-cover.jpg', href:'https://www.douyin.com/video/7699502423551819621/' }
       ]
     },
     switch: {
-      background:'live-switch.jpg', tag:'年度专场', title:'专场演出「幻醒之夜」', short:'幻醒之夜',
+      background:'live-switch.webp', tag:'年度专场', title:'专场演出「幻醒之夜」', short:'幻醒之夜',
       meta:['2026.11.13','广州','MAO Livehouse 广州中大店一号馆','20:00'],
       poster:'switch-poster.jpg', ratio:900 / 1238,
       desc:'以「魔女第一次睁眼」为概念：经历万千色彩汇入眼中的魔女，选择「跳」入新的创作阶段。是《GO JERSEY GO》阶段的终点，也是下一个泽西的起点。',
@@ -111,15 +111,15 @@ window.DZX = {
       tag:'音乐现场', title:'小红书 REDwave Stage', short:'REDwave',
       meta:['2026.11.28','北京','小红书 · 第一期'],  // 待补：具体场地
       poster:'', // 待补正式海报
-      sidePhoto:'guest-fan-1.jpg',
+      sidePhoto:'guest-fan-1.webp',
       desc:'小红书 REDwave Stage，邓泽西与范晓萱在现场聊音乐。',
-      background:'guest-fan-2.jpg',
-      photos:['guest-fan-1.jpg','guest-fan-2.jpg','redwave-group.jpg'],
-      thumbs:{'redwave-group.jpg':'redwave-thumb.jpg'},
+      background:'guest-fan-2.webp',
+      photos:['guest-fan-1.webp','guest-fan-2.webp','redwave-group.webp'],
+      thumbs:{'redwave-group.webp':'redwave-thumb.jpg'},
       captions:{
-        'guest-fan-1.jpg':'邓泽西与范晓萱 · REDwave Stage',
-        'guest-fan-2.jpg':'REDwave Stage · 北京站现场',
-        'redwave-group.jpg':'REDwave Stage 第一期 · 北京站合影 · 美丽唱片'
+        'guest-fan-1.webp':'邓泽西与范晓萱 · REDwave Stage',
+        'guest-fan-2.webp':'REDwave Stage · 北京站现场',
+        'redwave-group.webp':'REDwave Stage 第一期 · 北京站合影 · 美丽唱片'
       },
       videoLabel:'节目片段',
       videos:[{t:'范晓萱 · REDwave Stage 第一期', s:'哔哩哔哩 · 直播剪辑', href:'https://www.bilibili.com/video/BV11y1uzAE7U/'}]

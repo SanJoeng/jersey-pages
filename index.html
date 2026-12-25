@@ -20,8 +20,8 @@
 <link rel="apple-touch-icon" href="images/icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 17C3 8 10 4 16 4s13 4 13 13z' fill='%23E1363C' stroke='%231B1830' stroke-width='2'/%3E%3Ccircle cx='11' cy='10' r='2' fill='%23fff'/%3E%3Ccircle cx='19' cy='8' r='1.6' fill='%23fff'/%3E%3Ccircle cx='23' cy='13' r='1.8' fill='%23fff'/%3E%3Cpath d='M12 17h8l-1 11h-6z' fill='%23FFF6EA' stroke='%231B1830' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="images/scene-forest.jpg">
-<link rel="preload" as="image" href="images/forest-hd.jpg">
+<link rel="preload" as="image" href="images/scene-forest.webp">
+<link rel="preload" as="image" href="images/forest-hd.webp">
 <link rel="preload" as="image" href="images/forest-sky.webp">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/jersey.css">
@@ -53,7 +53,7 @@
 <!-- ============ START SCREEN ============ -->
 <div class="start" id="start" role="dialog" aria-modal="true" aria-labelledby="startTitle">
   <div class="reel" aria-hidden="true">
-    <img id="reelCover" src="images/scene-forest.jpg" alt="" fetchpriority="high">
+    <img id="reelCover" src="images/scene-forest.webp" alt="" fetchpriority="high">
     <video id="reelVideo" muted playsinline loop preload="none"></video>
   </div>
   <div class="dust" aria-hidden="true"></div>
@@ -71,9 +71,9 @@
   <div class="reel-footer">
     <div class="reel-name"><span id="reelIndex">01 / 03</span><b id="reelTitle">蘑菇森林</b></div>
     <div class="reel-nav" role="group" aria-label="选择片头场景">
-      <button type="button" aria-pressed="true" aria-label="蘑菇森林"><img src="images/scene-forest.jpg" alt=""></button>
-      <button type="button" aria-pressed="false" aria-label="无限办公室"><img src="images/scene-office.jpg" alt=""></button>
-      <button type="button" aria-pressed="false" aria-label="魔法觉醒"><img src="images/scene-magic.jpg" alt=""></button>
+      <button type="button" aria-pressed="true" aria-label="蘑菇森林"><img src="images/scene-forest.webp" alt=""></button>
+      <button type="button" aria-pressed="false" aria-label="无限办公室"><img src="images/scene-office.webp" alt=""></button>
+      <button type="button" aria-pressed="false" aria-label="魔法觉醒"><img src="images/scene-magic.webp" alt=""></button>
       <button type="button" class="motion-toggle" id="reelToggle" aria-label="暂停片头"></button>
     </div>
   </div>
@@ -120,12 +120,12 @@
         </defs>
       </svg>
       <img class="depth depth-sky" src="images/forest-sky.webp" alt="" fetchpriority="high">
-      <img class="depth depth-portrait" src="images/forest-hd.jpg" alt="邓泽西俯看蘑菇森林中行走的自己" fetchpriority="high">
+      <img class="depth depth-portrait" src="images/forest-hd.webp" alt="邓泽西俯看蘑菇森林中行走的自己" fetchpriority="high">
       <div class="depth depth-grove" aria-hidden="true">
         <img src="assets/forest-grove.webp" alt="" fetchpriority="high">
         <div class="forest-lights"></div>
       </div>
-      <img class="depth depth-walker" src="images/forest-hd.jpg" alt="">
+      <img class="depth depth-walker" src="images/forest-hd.webp" alt="">
       <div class="depth depth-near" aria-hidden="true"></div>
     </div>
   </div>
@@ -222,11 +222,11 @@
 <section class="feature" id="music">
   <div class="musichead"><p class="cap">精选作品　/　2026</p><h2 class="tit"><img class="title-art" width="3864" height="1500" src="images/lettering/music.svg" alt="音乐档案"></h2><img class="signature" width="6348" height="1500" src="images/lettering/music-en.svg" alt="Music Archive"><svg class="spark" aria-hidden="true"><use href="#s"/></svg></div>
   <div class="monitor" id="tv">
-    <img src="images/archive-crt.jpg" alt="邓泽西抱着复古显示器" width="1950" height="2600" loading="lazy">
+    <img src="images/archive-crt.webp" alt="邓泽西抱着复古显示器" width="1950" height="2600" loading="lazy">
     <div class="tv-face">
       <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
         <defs>
-          <!-- The inner bezel in a 950 × 695 region of archive-crt.jpg, starting at (496, 1336). -->
+          <!-- The inner bezel in a 950 × 695 region of archive-crt.webp, starting at (496, 1336). -->
           <path id="tubeEdge" d="M3 11 Q3 2 13 3 C263 20 648 31 939 22 Q948 22 948 31 C945 234 937 483 925 675 Q924 685 915 686 C650 697 290 689 14 673 Q4 673 4 665 C0 459 0 206 3 11Z"/>
           <clipPath id="tubeOpening" clipPathUnits="objectBoundingBox">
             <use href="#tubeEdge" transform="scale(.00105263158 .00143884892)"/>
@@ -237,7 +237,7 @@
             <!-- 01 专辑：左边封面，右边收听平台 -->
             <div class="crt__view view-album" id="viewAlbum">
               <div class="album">
-                <img class="album__cover" src="images/album-go.jpg" width="1200" height="1200" alt="《GO JERSEY GO》专辑封面">
+                <img class="album__cover" loading="lazy" decoding="async" src="images/album-go.jpg" width="1200" height="1200" alt="《GO JERSEY GO》专辑封面">
                 <div class="album__side">
                   <p class="album__hint">点击图标 · 收听全专</p>
                   <a class="plat" href="https://music.163.com/album?id=370794643" target="_blank" rel="noopener" data-cur="去听">
@@ -299,28 +299,28 @@
   <ol class="records">
     <li>
       <a class="record" href="https://music.apple.com/cn/song/1796520826" target="_blank" rel="noopener" data-cur="去听" aria-label="一切的一切，章若楠 · 张淼怡，在 Apple Music 中打开">
-        <span class="sleeve"><img src="images/written-everything.jpg" alt="" width="800" height="800" loading="lazy"></span>
+        <span class="sleeve"><img src="images/written-everything.webp" alt="" width="800" height="800" loading="lazy"></span>
         <span class="record-label"><b>一切的一切</b><span class="up" aria-hidden="true">↗</span></span>
         <span class="singer">章若楠 · 张淼怡</span>
       </a>
     </li>
     <li>
       <a class="record" href="https://music.apple.com/cn/song/1852418199" target="_blank" rel="noopener" data-cur="去听" aria-label="利爪，吴青峰，在 Apple Music 中打开">
-        <span class="sleeve"><img src="images/written-claw.jpg" alt="" width="800" height="800" loading="lazy"></span>
+        <span class="sleeve"><img src="images/written-claw.webp" alt="" width="800" height="800" loading="lazy"></span>
         <span class="record-label"><b>利爪</b><span class="up" aria-hidden="true">↗</span></span>
         <span class="singer">吴青峰</span>
       </a>
     </li>
     <li>
       <a class="record" href="https://music.apple.com/cn/song/1869193536" target="_blank" rel="noopener" data-cur="去听" aria-label="Yuck，周震南，在 Apple Music 中打开">
-        <span class="sleeve"><img src="images/written-yuck.jpg" alt="" width="800" height="800" loading="lazy"></span>
+        <span class="sleeve"><img src="images/written-yuck.webp" alt="" width="800" height="800" loading="lazy"></span>
         <span class="record-label"><b>Yuck</b><span class="up" aria-hidden="true">↗</span></span>
         <span class="singer">周震南</span>
       </a>
     </li>
     <li>
       <a class="record" href="https://music.apple.com/cn/song/6784880912" target="_blank" rel="noopener" data-cur="去听" aria-label="回到我，李晟，在 Apple Music 中打开">
-        <span class="sleeve"><img src="images/written-return.jpg" alt="" width="800" height="800" loading="lazy"></span>
+        <span class="sleeve"><img src="images/written-return.webp" alt="" width="800" height="800" loading="lazy"></span>
         <span class="record-label"><b>回到我</b><span class="up" aria-hidden="true">↗</span></span>
         <span class="singer">李晟</span>
       </a>
@@ -330,7 +330,7 @@
 
 <!-- ============ STAGE 04 — LIVE ============ -->
 <section class="feature" id="tour">
-  <img class="stage-photo" src="assets/live-switch.jpg" alt="" loading="lazy">
+  <img class="stage-photo" src="assets/live-switch.webp" alt="" loading="lazy">
   <div class="livehead"><p class="cap">演出记录　/　2026</p><h2 class="tit"><img class="title-art" width="1982" height="1500" src="images/lettering/live.svg" alt="演出"></h2><img class="signature" width="4994" height="1500" src="images/lettering/live-en.svg" alt="Live Shows"><svg class="spark" aria-hidden="true"><use href="#s"/></svg></div>
   <div class="gig-step" role="group" aria-label="预览其他演出">
     <button type="button" aria-label="上一场预览">←</button>
