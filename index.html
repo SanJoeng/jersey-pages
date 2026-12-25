@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>邓泽西 Jersey Deng｜官方网站</title>
+<meta name="description" content="邓泽西 Jersey Deng 官方网站。唱作人、音乐博主，四平台粉丝合计 465 万，《毒蘑菇》MV 全网播放破千万，首张全创作专辑《GO JERSEY GO》。">
+<meta name="theme-color" content="#1A1852">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="邓泽西 Jersey Deng">
+<meta property="og:title" content="邓泽西 Jersey Deng｜官方网站">
+<meta property="og:description" content="森林 下场大雨。毒蘑菇 长得茂密。留心 别上了身去。">
+<!-- 上线后把这里换成完整网址（https://你的域名/images/share.jpg），微信、微博分享时才会显示这张图 -->
+<meta property="og:image" content="images/share.jpg">
+<meta property="og:image:alt" content="邓泽西 Jersey Deng 与《毒蘑菇》中的蘑菇森林">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 17C3 8 10 4 16 4s13 4 13 13z' fill='%23E1363C' stroke='%231B1830' stroke-width='2'/%3E%3Ccircle cx='11' cy='10' r='2' fill='%23fff'/%3E%3Ccircle cx='19' cy='8' r='1.6' fill='%23fff'/%3E%3Ccircle cx='23' cy='13' r='1.8' fill='%23fff'/%3E%3Cpath d='M12 17h8l-1 11h-6z' fill='%23FFF6EA' stroke='%231B1830' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="images/scene-forest.jpg">
+<link rel="preload" as="image" href="images/forest-hd.jpg">
+<link rel="preload" as="image" href="images/forest-sky.webp">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/jersey.css">
+<link rel="stylesheet" href="css/details.css">
+<link rel="stylesheet" href="css/motion.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"邓泽西","alternateName":"Jersey Deng","jobTitle":"唱作人",
+ "sameAs":["https://www.douyin.com/user/MS4wLjABAAAAnO-oi62_UX918AyWpMKGpgoQGRt4Ge7JJSw1zJ9fXW4","https://www.xiaohongshu.com/user/profile/5d06449b0000000016027c30","https://space.bilibili.com/372742731","https://v.kuaishou.com/JR2dJDNY"]}
+</script>
+<noscript><style>
+  .start{display:none!important} body.is-locked{overflow:auto!important;height:auto!important}
+  .pop,.rise,.toast,.ch{opacity:1!important;transform:none!important}
+  .cards .card.pop.in{opacity:1!important;transform:rotate(var(--rot-in,0deg)) scale(var(--s))!important}
+  .live-view,.tvbar__b button,.board__tools{display:none!important}
+</style></noscript>
+</head>
+<body class="is-locked">
+
+<!-- cursor: a tiny amanita -->
+<div class="cur" id="cur" aria-hidden="true">
+  <svg class="cur__shroom" viewBox="0 0 32 32">
+    <path d="M3 17C3 8 10 4 16 4s13 4 13 13z" fill="#E1363C" stroke="#1B1830" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="11" cy="10" r="2.1" fill="#fff"/><circle cx="19" cy="8" r="1.6" fill="#fff"/><circle cx="23.5" cy="13" r="1.8" fill="#fff"/><circle cx="7.5" cy="14.5" r="1.3" fill="#fff"/>
+    <path d="M12 17h8l-1 11h-6z" fill="#FFF6EA" stroke="#1B1830" stroke-width="2.2" stroke-linejoin="round"/>
+  </svg>
+  <span class="cur__lab pill" id="curLab">看看</span>
+</div>
+
+<!-- ============ START SCREEN ============ -->
+<div class="start" id="start" role="dialog" aria-modal="true" aria-labelledby="startTitle">
+  <div class="reel" aria-hidden="true">
+    <img id="reelCover" src="images/scene-forest.jpg" alt="" fetchpriority="high">
+    <video id="reelVideo" muted playsinline loop preload="none"></video>
+  </div>
+  <div class="dust" aria-hidden="true"></div>
+  <div class="timecode" aria-hidden="true"><i></i><span id="reelClock">25:00:00</span></div>
+  <div class="start__mid">
+    <p class="cap">第 25 小时　/　THE 25TH HOUR</p>
+    <div class="intro-mark" id="startTitle">
+      <p class="tit"><img class="title-art" width="2923" height="1500" src="images/lettering/name.svg" alt="邓泽西"></p>
+      <img class="signature" width="5358" height="1500" src="images/lettering/name-en.svg" alt="Jersey Deng">
+      <svg class="spark" aria-hidden="true"><use href="#s"/></svg>
+    </div>
+    <button class="big-btn start__go" id="goStart" type="button">开始游戏 <svg viewBox="0 0 30 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M1 10h26M18 1l9 9-9 9"/></svg></button>
+  </div>
+  <button type="button" class="skip" id="skipStart">跳过片头 ↗</button>
+  <div class="reel-footer">
+    <div class="reel-name"><span id="reelIndex">01 / 03</span><b id="reelTitle">蘑菇森林</b></div>
+    <div class="reel-nav" role="group" aria-label="选择片头场景">
+      <button type="button" aria-pressed="true" aria-label="蘑菇森林"><img src="images/scene-forest.jpg" alt=""></button>
+      <button type="button" aria-pressed="false" aria-label="无限办公室"><img src="images/scene-office.jpg" alt=""></button>
+      <button type="button" aria-pressed="false" aria-label="魔法觉醒"><img src="images/scene-magic.jpg" alt=""></button>
+      <button type="button" class="motion-toggle" id="reelToggle" aria-label="暂停片头"></button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HUD ============ -->
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="s" viewBox="0 0 40 56"><path d="M20 0Q21 26 40 28Q21 30 20 56Q19 30 0 28Q19 26 20 0Z"/></symbol></defs></svg>
+<header class="hud mast" id="nav">
+  <a class="mark" href="#hero" aria-label="邓泽西 首页"><svg viewBox="0 0 54 48" fill="currentColor"><path fill-rule="evenodd" d="M3 22C3 14 14 2 27 2S51 14 51 22Q51 27 36 27C36 34 44 46 27 46S18 34 18 27Q3 27 3 22ZM12 18a3 3 0 1 0 6 0a3 3 0 1 0-6 0M22 10a4 4 0 1 0 8 0a4 4 0 1 0-8 0M35 18a3 3 0 1 0 6 0a3 3 0 1 0-6 0M23 31v6h2v-6M29 31v6h2v-6"/></svg>Jersey<sup>✳</sup></a>
+  <nav class="primary" aria-label="主要章节"><a href="#hero">首页</a><a href="#music">音乐档案</a><a href="#tour">演出</a></nav>
+  <div class="controls">
+    <button class="wave" id="sound" aria-label="背景音乐" aria-pressed="false"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="soundlab">SOUND OFF</span></button>
+    <button class="motion-toggle" id="motionToggle" aria-label="暂停背景动态"></button>
+    <button class="hamb" id="navBtn" type="button" aria-expanded="false" aria-controls="allPages"><span id="navLab" class="sr">菜单</span></button>
+  </div>
+  <nav class="directory" id="allPages" aria-label="所有章节">
+    <a href="#hero">首页</a><a href="#profile">身份卡</a><a href="#music">音乐档案</a><a href="#writing">为他人创作</a><a href="#tour">演出</a><a href="#awards">成就解锁</a><a href="#image">美丽照片</a><a href="#brands">品牌合作</a><a href="#ending">下班了</a><a href="#bonus">隐藏关卡</a>
+    <button id="replayTop" type="button">↺　重看片头</button>
+  </nav>
+  <span id="loveFill"></span>
+</header>
+<audio id="bgm" src="images/preview.m4a" preload="none" loop></audio>
+<div class="hud hud--br">
+  <!-- 只在 MV 还在播、电视却已经滑出画面时出现 -->
+  <button class="pill" id="mvStop" type="button" aria-label="停止播放 MV" hidden><span class="hrt"></span><span class="mvstop__l">停止 MV</span><span class="mvstop__s">■ MV</span></button>
+</div>
+<p class="subtitle" id="subtitle" aria-live="polite"></p>
+
+<main>
+
+<!-- ============ STAGE 01 — HERO / NIGHT FOREST ============ -->
+<section class="feature" id="hero" aria-label="首页">
+  <div class="forest-scene">
+    <div class="forest-frame">
+      <!-- Both figures use the original MV still, registered to a 1200 × 675 viewBox. -->
+      <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+        <defs>
+          <clipPath id="forestPortrait" clipPathUnits="objectBoundingBox">
+            <path transform="scale(.000833333333 .001481481481)" d="M645 469 Q667 448 673 429 Q677 399 693 386 L689 378 L685 295 C677 220 714 184 742 173 Q801 143 843 174 Q874 201 887 257 C900 313 921 344 945 359 L977 377 L1015 387 Q1032 393 1028 409 L1025 476 Q1035 480 1027 494 L1031 518 L1014 552 L1013 605 L606 605 L640 498 Q677 492 645 469Z"/>
+          </clipPath>
+          <clipPath id="forestWalker" clipPathUnits="objectBoundingBox">
+            <path transform="scale(.000833333333 .001481481481)" d="M389 493 C386 466 425 464 425 490 L420 491 Q423 503 415 506 L409 507 L409 512 L417 523 L415 540 L421 540 L424 551 Q435 557 434 563 L426 567 L416 559 L419 568 L422 591 L410 645 L389 645 L394 615 L380 631 L373 620 L403 593 L398 568 L394 579 L387 574 L384 568 Q364 574 368 560 L384 531Z"/>
+          </clipPath>
+        </defs>
+      </svg>
+      <img class="depth depth-sky" src="images/forest-sky.webp" alt="" fetchpriority="high">
+      <img class="depth depth-portrait" src="images/forest-hd.jpg" alt="邓泽西俯看蘑菇森林中行走的自己" fetchpriority="high">
+      <div class="depth depth-grove" aria-hidden="true">
+        <img src="assets/forest-grove.webp" alt="" fetchpriority="high">
+        <div class="forest-lights"></div>
+      </div>
+      <img class="depth depth-walker" src="images/forest-hd.jpg" alt="">
+      <div class="depth depth-near" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="homehead"><p class="cap">唱作人　/　SINGER-SONGWRITER</p><h1 class="tit"><img class="title-art" width="2923" height="1500" src="images/lettering/name.svg" alt="邓泽西"></h1><img class="signature" width="5358" height="1500" src="images/lettering/name-en.svg" alt="Jersey Deng"><svg class="spark" aria-hidden="true"><use href="#s"/></svg></div>
+  <div class="hero-actions">
+    <a class="cta" aria-label="听专辑 GO JERSEY GO" href="#music" data-tv="album"><span class="playtri"></span>听专辑</a>
+    <a class="secondary" href="#music" data-tv="toxic">看《毒蘑菇》MV <span class="up">↗</span></a>
+  </div>
+  <div class="stats" role="group" aria-label="平台粉丝量"><div class="total"><strong data-count>465<em>W</em></strong><label>四平台粉丝合计</label></div>
+    <a class="stat" href="https://v.douyin.com/D9CfkiYyBo8/" target="_blank" rel="noopener"><small>抖音<span class="up">↗</span></small><b data-count>242.2<i>W</i></b></a>
+    <a class="stat" href="https://xhslink.com/o/950huFdzbRw" target="_blank" rel="noopener"><small>小红书<span class="up">↗</span></small><b data-count>84.7<i>W</i></b></a>
+    <a class="stat" href="https://b23.tv/uKcrLhS" target="_blank" rel="noopener"><small>哔哩哔哩<span class="up">↗</span></small><b data-count>65.2<i>W</i></b></a>
+    <a class="stat" href="https://v.kuaishou.com/JR2dJDNY" target="_blank" rel="noopener"><small>快手<span class="up">↗</span></small><b data-count>72.9<i>W</i></b></a>
+    <a class="round" href="#profile" aria-label="查看身份卡">↓</a></div>
+</section>
+
+<!-- ============ STAGE 02 — IDENTITY ============ -->
+<section class="sec profile" id="profile" data-sub="这里只有视角　没有真的">
+  <div class="head head--c">
+    <span class="head__stage">Stage 02 · Identity</span>
+    <div class="chapter-title"><h2 class="tit"><img class="title-art" width="2923" height="1500" src="images/lettering/profile.svg" alt="身份卡"></h2><img class="signature" width="3206" height="1500" src="images/lettering/profile-en.svg" alt="Identity"></div>
+    <span class="head__en it">三张牌，同一个人。<span class="t-narrow">左右滑动查看。</span></span>
+  </div>
+
+  <div class="identity-tabs" role="group" aria-label="选择身份卡"></div>
+  <div class="cards">
+    <article class="card pop" style="--rot:-5deg;--rot-in:-3deg" data-cur="大厂上班族">
+      <div class="card__face">
+        <div class="card__img"><img src="images/office-papers.jpg" alt="邓泽西 坐在打印机上，文件纷飞" loading="lazy"></div>
+        <span class="card__sheen" aria-hidden="true"></span>
+        <i class="card__orn a" aria-hidden="true"></i><i class="card__orn b" aria-hidden="true"></i><i class="card__orn c" aria-hidden="true"></i><i class="card__orn d" aria-hidden="true"></i>
+        <div class="card__info">
+          <span class="card__k">2022 — 2025</span>
+          <h3 class="card__h">大厂上班族<small>MUGGLE</small></h3>
+          <p class="card__p">前音乐大厂在职从业者。摸鱼是被抓包的，大饼是抢不赢的，公司是肯定不能炸的。</p>
+          <div class="card__ft"><span>状态 · 已下线</span><span>LV.25</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card card--main pop" style="--rot:0deg;--rot-in:0deg" data-cur="音乐人">
+      <div class="card__face">
+        <div class="card__img"><img src="images/green-gel.jpg" alt="邓泽西 与悬浮的金属蘑菇" loading="lazy"></div>
+        <span class="card__role">★ 现任身份</span>
+        <span class="card__sheen" aria-hidden="true"></span>
+        <i class="card__orn a" aria-hidden="true"></i><i class="card__orn b" aria-hidden="true"></i><i class="card__orn c" aria-hidden="true"></i><i class="card__orn d" aria-hidden="true"></i>
+        <div class="card__info">
+          <span class="card__k">2026 — NOW</span>
+          <h3 class="card__h">音乐人<small>MUSICIAN</small></h3>
+          <p class="card__p">首张全创作专辑《Go Jersey Go》· 首次个人巡演「我在第25小时开启」· 年度专场「幻醒之夜」。</p>
+          <div class="card__ft"><span>全创作专辑 · 个人巡演</span><span>LV.MAX</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card pop" style="--rot:5deg;--rot-in:3deg" data-cur="博主">
+      <div class="card__face">
+        <div class="card__img"><img src="images/book.jpg" alt="邓泽西 举起一本书" loading="lazy"></div>
+        <span class="card__sheen" aria-hidden="true"></span>
+        <i class="card__orn a" aria-hidden="true"></i><i class="card__orn b" aria-hidden="true"></i><i class="card__orn c" aria-hidden="true"></i><i class="card__orn d" aria-hidden="true"></i>
+        <div class="card__info">
+          <span class="card__k">2025 —</span>
+          <h3 class="card__h">博主<small>CREATOR</small></h3>
+          <p class="card__p">现象级音乐垂类博主，互联网爆点制造机。四平台粉丝合计 465 万。</p>
+          <div class="card__ft"><span>状态 · 在线</span><span>人机感</span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="sheet">
+    <figure class="portrait">
+      <img src="images/look-album-2.jpg" loading="lazy" alt="专辑《Go Jersey Go》造型，邓泽西从墨镜上方望向镜头">
+      <figcaption>GO JERSEY GO <span>2026　✦</span></figcaption>
+    </figure>
+    <div class="bio rise">
+      <h3 class="bio__k">关于邓泽西 <small>ABOUT JERSEY</small></h3>
+      <p>邓泽西曾是前音乐大厂在职从业者，从一名独具辨识度「人机感」标签的音乐博主到如今成为 <b>Gap Year 全职音乐人、唱作人</b>。非音乐科班出身却拥有自成一派的创作审美。</p>
+      <p>2025 年，邓泽西依托极致个人风格与独创音乐技法，创造了全网标志性音乐标签，成为现象级音乐垂类博主。「无痛电音」「手动半音」「一遮一放」「人机秘籍」等多个视频持续刷屏，均达数百万播放。</p>
+      <p>2026 年，邓泽西逐渐建立个人音乐表达，开始以独立唱作人的身份推出首张个人专辑、开启个人巡演，在这一年完成了从个人音乐表达向完整音乐作品与现场呈现的进一步延伸，成为兼具 Z 世代流行文化属性、成熟音乐工业制作水准与出众现场表现力的新生代唱作音乐人。</p>
+      <div class="skills">
+        <div class="skill"><div class="skill__t"><b>无痛电音</b><span>技能 01</span></div><div class="skill__bar"><i style="--v:88%"></i></div></div>
+        <div class="skill"><div class="skill__t"><b>手动半音</b><span>技能 02</span></div><div class="skill__bar"><i style="--v:82%"></i></div></div>
+        <div class="skill"><div class="skill__t"><b>一遮一放</b><span>技能 03</span></div><div class="skill__bar"><i style="--v:91%"></i></div></div>
+        <div class="skill"><div class="skill__t"><b>人机秘籍</b><span>挑战榜 Top1</span></div><div class="skill__bar"><i style="--v:100%"></i></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="cloud-edge" style="--c:#D7D9DF" aria-hidden="true"></div>
+</section>
+
+<!-- ============ STAGE 03 — MUSIC ARCHIVE ============ -->
+<section class="feature" id="music">
+  <div class="musichead"><p class="cap">精选作品　/　2026</p><h2 class="tit"><img class="title-art" width="3864" height="1500" src="images/lettering/music.svg" alt="音乐档案"></h2><img class="signature" width="6348" height="1500" src="images/lettering/music-en.svg" alt="Music Archive"><svg class="spark" aria-hidden="true"><use href="#s"/></svg></div>
+  <div class="monitor" id="tv">
+    <img src="images/archive-crt.jpg" alt="邓泽西抱着复古显示器" width="1950" height="2600" loading="lazy">
+    <div class="tv-face">
+      <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+        <defs>
+          <!-- The inner bezel in a 950 × 695 region of archive-crt.jpg, starting at (496, 1336). -->
+          <path id="tubeEdge" d="M3 11 Q3 2 13 3 C263 20 648 31 939 22 Q948 22 948 31 C945 234 937 483 925 675 Q924 685 915 686 C650 697 290 689 14 673 Q4 673 4 665 C0 459 0 206 3 11Z"/>
+          <clipPath id="tubeOpening" clipPathUnits="objectBoundingBox">
+            <use href="#tubeEdge" transform="scale(.00105263158 .00143884892)"/>
+          </clipPath>
+        </defs>
+      </svg>
+      <div class="crt__screen" id="crt">
+            <!-- 01 专辑：左边封面，右边收听平台 -->
+            <div class="crt__view view-album" id="viewAlbum">
+              <div class="album">
+                <img class="album__cover" src="images/album-go.jpg" width="1200" height="1200" alt="《GO JERSEY GO》专辑封面">
+                <div class="album__side">
+                  <p class="album__hint">点击图标 · 收听全专</p>
+                  <a class="plat" href="https://music.163.com/album?id=370794643" target="_blank" rel="noopener" data-cur="去听">
+                    <i class="plat__ic" style="--pc:#C20C0C" data-logo="netease">云</i><b>网易云音乐</b><span class="plat__go" aria-hidden="true">↗</span></a>
+                  <a class="plat" href="https://y.qq.com/n/ryqq/search?w=GO%20JERSEY%20GO%20%E9%82%93%E6%B3%BD%E8%A5%BF" target="_blank" rel="noopener" data-cur="去听" data-listen="qq">
+                    <i class="plat__ic" style="--pc:#31C27C;color:#06352B" data-logo="qq">Q</i><b>QQ音乐</b><span class="plat__go" aria-hidden="true">↗</span></a>
+                  <a class="plat" href="https://www.douyin.com/search/%E9%82%93%E6%B3%BD%E8%A5%BF%20GO%20JERSEY%20GO" target="_blank" rel="noopener" data-cur="去听" data-listen="qishui">
+                    <i class="plat__ic" style="--pc:#00D6A0;color:#06352B" data-logo="qishui">汽</i><b>汽水音乐</b><span class="plat__go" aria-hidden="true">↗</span></a>
+                  <a class="plat" href="https://music.apple.com/cn/album/go-jersey-go/1892961594" target="_blank" rel="noopener" data-cur="去听">
+                    <i class="plat__ic" style="--pc:#FA2D48"><img src="images/brand-apple.png" alt=""></i><b>Apple Music</b><span class="plat__go" aria-hidden="true">↗</span></a>
+                  <a class="plat" href="https://open.spotify.com/album/4I7yegLbzKNpJR36lJ9WUE" target="_blank" rel="noopener" data-cur="去听">
+                    <i class="plat__ic" style="--pc:#1DB954"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.7.7 0 0 1-1 .2c-2.6-1.6-5.9-2-9.8-1.1a.7.7 0 1 1-.3-1.3c4.2-1 7.9-.5 10.8 1.3.3.2.4.6.3.9zm1.2-2.8a.9.9 0 0 1-1.2.3c-3-1.8-7.5-2.4-11-1.3a.9.9 0 1 1-.5-1.7c4-1.2 9-.6 12.4 1.5.4.2.5.7.3 1.2zm.1-2.9C14.2 8.6 8.4 8.4 5.1 9.4a1 1 0 1 1-.6-2c3.8-1.2 10.2-.9 14.3 1.5a1 1 0 1 1-1 1.7z"/></svg></i><b>Spotify</b><span class="plat__go" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- 02 毒蘑菇 / 03 可我不会魔法：先放片段或概念视觉，点击后按需加载本地视频 -->
+            <div class="crt__view mvview" id="viewToxic">
+              <video poster="images/still-toxic.jpg" muted loop playsinline preload="none" aria-label="《毒蘑菇》Official MV 片段"></video>
+            </div>
+            <div class="crt__view mvview on" id="viewMagic"><video poster="images/still-magic.jpg" muted loop playsinline preload="none" aria-label="《可我不会魔法》MV 片段"></video></div>
+
+            <span class="crt__scan"></span><span class="crt__static"></span><span class="crt__glass"></span>
+            <svg class="crt__rim" viewBox="0 0 950 695" preserveAspectRatio="none" aria-hidden="true" focusable="false" fill="none" stroke="#080a19">
+              <use href="#tubeEdge" stroke-width="24" opacity=".18"/>
+              <use href="#tubeEdge" stroke-width="10" opacity=".42"/>
+            </svg>
+            <button class="crt__play" id="tvPlay" type="button" data-cur="播放" hidden><i aria-hidden="true"></i><span>播放完整 MV</span></button>
+            <span class="crt__osd" id="crtOsd" aria-hidden="true">CH 01 ▶</span>
+          </div>
+
+      <div class="tvbar">
+        <p class="tvbar__t" id="tvTitle" aria-live="polite">《GO JERSEY GO》· 11 首</p>
+        <div class="tvbar__b">
+          <button class="pill" id="tvZoom" type="button" aria-pressed="false">放大播放</button>
+          <button class="pill" id="tvBtn" type="button" hidden><span class="hrt"></span><span id="tvBtnLab">播放完整 MV</span></button>
+          <a class="pill" id="tvOut" href="https://www.bilibili.com/video/BV1YzXkB3Exp/" target="_blank" rel="noopener" data-cur="去看" hidden><span class="hrt"></span>B 站观看 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="listen" id="listen" hidden><p class="listen__h">收听全专</p></div>
+  <div class="songs" id="slots">
+    <button class="song" data-view="album"><small>CH.01</small><img src="images/album-go.jpg" alt="" loading="lazy"><span><b>GO JERSEY GO</b><em>ALBUM　/　11 TRACKS</em></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="up">↗</span></button>
+    <button class="song" data-view="toxic"><small>CH.02</small><img src="images/toxic.jpg" alt="" loading="lazy"><span><b>毒蘑菇</b><em>OFFICIAL MV　/　02:17</em></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="up">↗</span></button>
+    <button class="song" data-view="magic"><small>CH.03</small><img src="images/magic-cover.jpg" alt="" loading="lazy"><span><b>可我不会魔法</b><em>OFFICIAL MV　/　03:11</em></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="up">↗</span></button>
+  </div>
+</section>
+
+<section class="writing" id="writing" aria-labelledby="writtenTitle">
+  <div class="written-head">
+    <div class="written-title">
+      <h2 class="tit" id="writtenTitle"><img class="title-art" src="images/lettering/writing.svg" width="4820" height="1500" alt="为他人创作"></h2>
+      <img class="signature" src="images/lettering/writing-en.svg" width="5858" height="1500" alt="Written For">
+      <svg class="spark" aria-hidden="true"><use href="#s"/></svg>
+    </div>
+  </div>
+  <ol class="records">
+    <li>
+      <a class="record" href="https://music.apple.com/cn/song/1796520826" target="_blank" rel="noopener" data-cur="去听" aria-label="一切的一切，章若楠 · 张淼怡，在 Apple Music 中打开">
+        <span class="sleeve"><img src="images/written-everything.jpg" alt="" width="800" height="800" loading="lazy"></span>
+        <span class="record-label"><b>一切的一切</b><span class="up" aria-hidden="true">↗</span></span>
+        <span class="singer">章若楠 · 张淼怡</span>
+      </a>
+    </li>
+    <li>
+      <a class="record" href="https://music.apple.com/cn/song/1852418199" target="_blank" rel="noopener" data-cur="去听" aria-label="利爪，吴青峰，在 Apple Music 中打开">
+        <span class="sleeve"><img src="images/written-claw.jpg" alt="" width="800" height="800" loading="lazy"></span>
+        <span class="record-label"><b>利爪</b><span class="up" aria-hidden="true">↗</span></span>
+        <span class="singer">吴青峰</span>
+      </a>
+    </li>
+    <li>
+      <a class="record" href="https://music.apple.com/cn/song/1869193536" target="_blank" rel="noopener" data-cur="去听" aria-label="Yuck，周震南，在 Apple Music 中打开">
+        <span class="sleeve"><img src="images/written-yuck.jpg" alt="" width="800" height="800" loading="lazy"></span>
+        <span class="record-label"><b>Yuck</b><span class="up" aria-hidden="true">↗</span></span>
+        <span class="singer">周震南</span>
+      </a>
+    </li>
+    <li>
+      <a class="record" href="https://music.apple.com/cn/song/6784880912" target="_blank" rel="noopener" data-cur="去听" aria-label="回到我，李晟，在 Apple Music 中打开">
+        <span class="sleeve"><img src="images/written-return.jpg" alt="" width="800" height="800" loading="lazy"></span>
+        <span class="record-label"><b>回到我</b><span class="up" aria-hidden="true">↗</span></span>
+        <span class="singer">李晟</span>
+      </a>
+    </li>
+  </ol>
+</section>
+
+<!-- ============ STAGE 04 — LIVE ============ -->
+<section class="feature" id="tour">
+  <img class="stage-photo" src="assets/live-switch.jpg" alt="" loading="lazy">
+  <div class="livehead"><p class="cap">演出记录　/　2026</p><h2 class="tit"><img class="title-art" width="1982" height="1500" src="images/lettering/live.svg" alt="演出"></h2><img class="signature" width="4994" height="1500" src="images/lettering/live-en.svg" alt="Live Shows"><svg class="spark" aria-hidden="true"><use href="#s"/></svg></div>
+  <div class="gig-step" role="group" aria-label="预览其他演出">
+    <button type="button" aria-label="上一场预览">←</button>
+    <span aria-live="polite"></span>
+    <button type="button" aria-label="下一场预览">→</button>
+  </div>
+  <div class="shows" id="liveList">
+    <button class="gig" data-show="tour25"><small>01</small><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>我在第25小时开启</b><em>个人巡演</em><span class="up">↗</span></button>
+    <button class="gig" data-show="soda"><small>02</small><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>武汉汽水音乐节</b><em>音乐节</em><span class="up">↗</span></button>
+    <button class="gig" data-show="wuzhen"><small>03</small><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>乌镇戏剧节 · 夜游神</b><em>特别演出</em><span class="up">↗</span></button>
+    <button class="gig" data-show="switch"><small>04</small><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>幻醒之夜</b><em>年度专场</em><span class="up">↗</span></button>
+    <button class="gig" data-show="redwave"><small>05</small><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>REDwave Stage</b><em>音乐现场</em><span class="up">↗</span></button>
+  </div>
+  <div class="venue"><small></small><h3></h3><button class="secondary" id="openShow"><span id="openShowLab"></span><span class="up">↗</span></button></div>
+  <button class="livecard" id="liveView"><span id="livePoster"></span><span class="stub"><span class="code"></span><b>ADMIT ONE ↗</b></span></button>
+</section>
+
+<!-- ============ STAGE 05 — ACHIEVEMENTS ============ -->
+<section class="sec ach" id="awards" data-sub="说实话　过年也是一种压力">
+  <div class="ach__bg" aria-hidden="true"></div>
+  <div class="head">
+    <span class="head__stage">Stage 05 · Achievements</span>
+    <div class="chapter-title"><h2 class="tit"><img class="title-art" width="3864" height="1500" src="images/lettering/awards.svg" alt="成就解锁"></h2><img class="signature" width="5160" height="1500" src="images/lettering/awards-en.svg" alt="Achievements"></div>
+    <span class="head__en it">奖项、榜单与媒体报道</span>
+  </div>
+
+  <div class="ach__wrap" id="achWrap">
+    <div class="ach__count">
+      <div class="switches" id="awardTabs" role="group" aria-label="筛选成就">
+        <button type="button" data-kind="award" aria-pressed="true">奖项</button>
+        <button type="button" data-kind="chart" aria-pressed="false">榜单</button>
+        <button type="button" data-kind="press" aria-pressed="false">媒体</button>
+      </div><b id="achN" aria-live="polite">05 / 09</b>
+    </div>
+    <div class="toasts" id="toasts">
+      <div class="toast" data-kind="award"><span class="toast__ic"><img src="images/s01c.webp" alt="" loading="lazy"></span><span class="toast__t"><small>行业奖项 · 2026</small><b>年度十大音乐创作者</b><span>汽水音乐 &amp; 抖音 看见音乐计划年度盛典</span></span><span class="toast__x">UNLOCKED</span></div>
+      <div class="toast" data-kind="chart"><span class="toast__ic"><img src="images/s02c.webp" alt="" loading="lazy"></span><span class="toast__t"><small>年度榜单 · Apple Music</small><b>年度最佳歌曲<wbr>《可我不会魔法》</b><span>Apple Music 2026 Best of Apple Music</span></span><span class="toast__x">UNLOCKED</span></div>
+      <div class="toast" data-kind="award"><span class="toast__ic"><img src="images/s03c.webp" alt="" loading="lazy"></span><span class="toast__t"><small>行业奖项 · 2026</small><b>抖音年度影响力<wbr>音乐创作者</b><span>2026 抖音</span></span><span class="toast__x">UNLOCKED</span></div>
+      <div class="toast" data-kind="award"><span class="toast__ic"><img src="images/s04c.webp" alt="" loading="lazy"></span><span class="toast__t"><small>行业奖项 · 2026</small><b>抖音<wbr>「年度十大标杆创作者」</b><span>2026 抖音</span></span><span class="toast__x">UNLOCKED</span></div>
+      <div class="toast" data-kind="award"><span class="toast__ic"><img src="images/s05c.webp" alt="" loading="lazy"></span><span class="toast__t"><small>行业奖项</small><b>RED 新生代创作者</b><span>首届 RED 新生代创作大赛 · 音乐日志赛道获奖者</span></span><span class="toast__x">UNLOCKED</span></div>
+      <div class="toast" data-kind="chart"><span class="toast__ic"><img src="images/s06c.webp" alt="" loading="lazy"></span><span class="toast__t"><small>榜单 · 网易云音乐</small><b>硬地原创音乐榜<wbr>「3&amp;4&nbsp;月最佳单曲」Top9</b><span>《如果我生命将在今晚结束》</span></span><span class="toast__x">UNLOCKED</span></div>
+      <div class="toast" data-kind="award"><span class="toast__ic"><img src="images/s07c.webp" alt="" loading="lazy"></span><span class="toast__t"><small>评选 · CareForMusic 音乐光荣</small><b>CareForBuds 拔萃新声 · 2026 上半年年度新人</b><span>2026 上半年优秀音乐评选</span></span><span class="toast__x">UNLOCKED</span></div>
+      <div class="toast" data-kind="chart"><span class="toast__ic"><img src="images/s08c.webp" alt="" loading="lazy"></span><span class="toast__t"><small>全网爆款</small><b>「人机秘籍」<wbr>抖音挑战榜 Top1</b><span>抖音主榜 Top23 ·「无痛电音」「手动半音」「一遮一放」持续刷屏</span></span><span class="toast__x">UNLOCKED</span></div>
+      <div class="toast" data-kind="press"><span class="toast__ic"><img src="images/s00c.webp" alt="" loading="lazy"></span><span class="toast__t"><small>媒体推荐</small><b>Wonderland 杂志<wbr>音乐人板块推荐</b><span>#WonderMusic# 人物专访</span></span><span class="toast__x">UNLOCKED</span></div>
+    </div>
+    <figure class="press-figure">
+      <button id="pressOpen" type="button" aria-label="放大查看荣誉与媒体照片"><img src="assets/award.jpg" alt="邓泽西在颁奖礼上致辞" loading="lazy"><span aria-hidden="true">↗</span></button>
+      <figcaption><span id="pressLabel">年度盛典 · 领奖时刻</span>
+        <span class="press-controls">
+          <button type="button" id="pressBack" aria-label="上一张荣誉照片">←</button>
+          <button type="button" id="pressNext" aria-label="下一张荣誉照片">→</button>
+        </span>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="cloud-edge" style="--c:var(--paper)" aria-hidden="true"></div>
+</section>
+
+<!-- ============ STAGE 06 — PHOTO STICKER PAGE ============ -->
+<section class="sec book-sec" id="image" data-sub="歪～歪～">
+  <div class="head">
+    <span class="head__stage">Stage 06 · Photo Book</span>
+    <div class="chapter-title"><h2 class="tit"><img class="title-art" width="3864" height="1500" src="images/lettering/image.svg" alt="美丽照片"></h2><img class="signature" width="4813" height="1500" src="images/lettering/image-en.svg" alt="Photo Book"></div>
+    <span class="head__en it"><span class="t-desk">拖动照片自由排版，点开看大图。</span><span class="t-nodesk">点开看大图，左右滑动切换。</span></span>
+  </div>
+
+  <div class="book-actions">
+    <div class="switches" id="bookTabs" aria-label="照片分类" role="group"></div>
+    <button id="boardReset" type="button" disabled>↺　摆回原位</button>
+  </div>
+  <div class="board" id="board">
+    <!-- 01 专辑物料视觉 -->
+    <div class="board__g">
+      <h3 class="board__glabel" style="left:0.2%;top:0"><b>01</b>专辑物料视觉</h3>
+      <figure class="st st--ph" style="left:0.3%;top:4%;width:16.3%;--r:-3deg"><span class="tape"></span><img src="images/green-gel.jpg" alt="《GO JERSEY GO》专辑造型：与悬浮的金属蘑菇" loading="lazy"><figcaption>GO JERSEY GO <small>专辑造型</small></figcaption></figure>
+      <figure class="st st--ph" style="left:17.9%;top:5%;width:17.5%;--r:2.2deg"><span class="tape tape--c"></span><img src="images/album-go.jpg" alt="《GO JERSEY GO》专辑封面" loading="lazy"><figcaption>GO JERSEY GO <small>专辑封面</small></figcaption></figure>
+      <figure class="st st--ph" style="left:36.7%;top:3.6%;width:16.1%;--r:-2deg"><span class="tape tape--l"></span><img src="images/look-album-1.jpg" alt="《GO JERSEY GO》专辑造型：扶着墨镜" loading="lazy"><figcaption>GO JERSEY GO <small>专辑造型</small></figcaption></figure>
+      <figure class="st st--ph" style="left:54.1%;top:4.6%;width:15.8%;--r:3deg"><span class="tape"></span><img src="images/look-album-2.jpg" alt="《GO JERSEY GO》专辑造型：墨镜特写" loading="lazy"><figcaption>GO JERSEY GO <small>专辑造型</small></figcaption></figure>
+      <figure class="st" style="left:73.6%;top:5.4%;width:10.6%;--r:8deg"><img class="sticker" src="images/s02.webp" alt="笑笑菇贴纸" loading="lazy"></figure>
+      <figure class="st" style="left:88.6%;top:10.6%;width:8.6%;--r:-8deg"><img class="sticker" src="images/s01.webp" alt="独眼菇贴纸" loading="lazy"></figure>
+    </div>
+
+    <!-- 02 打工人班味视觉 -->
+    <div class="board__g">
+      <h3 class="board__glabel" style="left:31.9%;top:33.2%"><b>02</b>打工人班味</h3>
+      <figure class="st st--ph" style="left:31.9%;top:36.9%;width:16.1%;--r:-2.4deg"><span class="tape tape--l"></span><img src="images/look-muggle.jpg" alt="MUGGLE OFFICE WORKER 人偶包装" loading="lazy"><figcaption>MUGGLE <small>可我不会魔法</small></figcaption></figure>
+      <figure class="st st--ph" style="left:48.9%;top:36%;width:16.6%;--r:2.6deg"><span class="tape"></span><img src="images/office-papers.jpg" alt="邓泽西 坐在打印机上，文件纷飞" loading="lazy"><figcaption>打印机 <small>可我不会魔法</small></figcaption></figure>
+      <figure class="st st--ph" style="left:66.6%;top:37%;width:15.8%;--r:-2deg"><span class="tape tape--c"></span><img src="images/look-crt.jpg" alt="邓泽西 抱着 CRT 显示器" loading="lazy"><figcaption>CRT <small>可我不会魔法</small></figcaption></figure>
+      <figure class="st st--ph" style="left:83.3%;top:36.2%;width:16.1%;--r:2.4deg"><span class="tape tape--l"></span><img src="images/diorama.jpg" alt="邓泽西 坐在巨大的咖啡机上" loading="lazy"><figcaption>咖啡机 <small>可我不会魔法</small></figcaption></figure>
+      <figure class="st" style="left:8.3%;top:36.4%;width:14.3%;--r:-5deg"><img class="sticker" src="images/doll-back.webp" alt="玩偶 33 背面" loading="lazy"></figure>
+      <span class="board__note" style="left:6.4%;top:58.4%;--r:-4deg">33 今天也打卡了 →</span>
+    </div>
+
+    <!-- 03 Wonderland 杂志 -->
+    <div class="board__g">
+      <h3 class="board__glabel" style="left:0.2%;top:65.5%"><b>03</b>Wonderland 杂志</h3>
+      <figure class="st st--ph" style="left:0.3%;top:69.2%;width:15.7%;--r:2deg"><span class="tape tape--c"></span><img src="images/wl-1.jpg" alt="Wonderland 杂志拍摄" loading="lazy"><figcaption>Wonderland <small>拍摄 01</small></figcaption></figure>
+      <figure class="st st--ph" style="left:17%;top:68.4%;width:15.7%;--r:-2.6deg"><span class="tape"></span><img src="images/wl-2.jpg" alt="Wonderland 杂志拍摄" loading="lazy"><figcaption>Wonderland <small>拍摄 02</small></figcaption></figure>
+      <figure class="st st--ph" style="left:34%;top:69.1%;width:17%;--r:2deg"><span class="tape tape--l"></span><img src="images/wl-3.jpg" alt="Wonderland 杂志内页" loading="lazy"><figcaption>Magazine <small>内页 01</small></figcaption></figure>
+      <figure class="st st--ph" style="left:33.6%;top:86.9%;width:17%;--r:-2deg"><span class="tape"></span><img src="images/wl-4.jpg" alt="Wonderland 杂志内页" loading="lazy"><figcaption>Magazine <small>内页 02</small></figcaption></figure>
+    </div>
+
+    <!-- 04 合照：照片到了以后，在 js/content.js 的 group 里填文件名 -->
+    <div class="board__g">
+      <h3 class="board__glabel" style="left:53.6%;top:65.5%"><b>04</b>合照</h3>
+      <figure class="st st--ph guest" data-group="0" style="left:53.6%;top:69.4%;width:14.8%;--r:-2.4deg"><span class="tape"></span>
+        <figcaption></figcaption></figure>
+      <figure class="st st--ph guest" data-group="1" style="left:69.4%;top:68.6%;width:14.8%;--r:2.6deg"><span class="tape tape--c"></span>
+        <figcaption></figcaption></figure>
+      <figure class="st st--ph guest" data-group="2" style="left:85.1%;top:69.6%;width:14.8%;--r:-2deg"><span class="tape tape--l"></span>
+        <figcaption></figcaption></figure>
+      <figure class="st st--fill" style="left:62.9%;top:95%;width:6.5%;--r:8deg"><img class="sticker" src="images/s05.webp" alt="多头菇贴纸" loading="lazy"></figure>
+      <figure class="st" style="left:91.5%;top:97.4%;width:8%;--r:-10deg"><img class="sticker" src="images/s03.webp" alt="小炸菇贴纸" loading="lazy"></figure>
+    </div>
+
+
+  </div>
+  <div class="cloud-edge" style="--c:#F3EEF8" aria-hidden="true"></div>
+</section>
+
+<!-- ============ STAGE 07 — BRANDS ============ -->
+<section class="sec brands-sec" id="brands" data-sub="毒蘑菇　长得茂密">
+  <div class="head">
+    <span class="head__stage">Stage 07 · Partners</span>
+    <div class="chapter-title"><h2 class="tit"><img class="title-art" width="3864" height="1500" src="images/lettering/brands.svg" alt="品牌合作"></h2><img class="signature" width="3483" height="1500" src="images/lettering/brands-en.svg" alt="Partners"></div>
+    
+  </div>
+
+  <div class="brand-wall" role="group" aria-label="按品牌筛选合作视频">
+    <button class="bw" type="button" data-brand="apple" aria-pressed="false"><img src="images/brand-apple.png" alt="Apple" loading="lazy"></button>
+    <button class="bw" type="button" data-brand="bambu" aria-pressed="false"><img src="images/brand-bambu.png" alt="拓竹 Bambu Lab" loading="lazy"></button>
+    <button class="bw" type="button" data-brand="jameson" aria-pressed="false"><img src="images/brand-jameson.png" alt="尊美醇 Jameson" loading="lazy"></button>
+    <button class="bw" type="button" data-brand="coach" aria-pressed="false"><img src="assets/brand-coach.png" alt="Coach" loading="lazy"></button>
+    <button class="bw" type="button" data-brand="cadillac" aria-pressed="false"><img src="images/brand-cadillac.png" alt="凯迪拉克 Cadillac" loading="lazy"></button>
+    <button class="bw" type="button" data-brand="on" aria-pressed="false"><span class="bw__word bw__word--on" role="img" aria-label="昂跑 On" data-logo="on">On</span></button>
+  </div>
+
+  <div class="bvid">
+    <div class="bvid__h">
+      <h3>合作视频 <small id="brandCount" aria-live="polite">07</small></h3>
+      <span id="brandHint">选择上方品牌查看作品</span>
+      <button type="button" id="allBrands" hidden>全部品牌　×</button>
+    </div>
+    <div class="bvg">
+      <a class="vcard" href="https://v.douyin.com/NaMaOyrfBjo/" target="_blank" rel="noopener" style="--c1:#3B2E8C;--c2:#151137" data-cover="apple" data-cur="播放">
+        <span class="vcard__top"><span class="vcard__logo"><img src="images/brand-apple.png" alt=""></span><span class="vcard__len">2:07</span></span>
+        <span class="vcard__b">Apple · MacBook</span>
+        <span class="vcard__t">「我要开始写歌了<wbr>——关于《毒蘑菇》」</span>
+        <span class="vcard__ft"><span class="vcard__play"><i aria-hidden="true">▶</i>观看</span><span class="vcard__pf vcard__pf--dy">抖音 ↗</span></span>
+      </a>
+      <a class="vcard" href="https://v.douyin.com/VkpaROUkc2s/" target="_blank" rel="noopener" style="--c1:#1F7A52;--c2:#0B3426" data-cover="bambu" data-cur="播放">
+        <span class="vcard__top"><span class="vcard__logo"><img src="images/brand-bambu.png" alt=""></span><span class="vcard__len">2:55</span></span>
+        <span class="vcard__b">拓竹 · Bambu Lab</span>
+        <span class="vcard__t">「一封给两年前<wbr>的回信——<wbr>我拍成了 MV」</span>
+        <span class="vcard__ft"><span class="vcard__play"><i aria-hidden="true">▶</i>观看</span><span class="vcard__pf vcard__pf--dy">抖音 ↗</span></span>
+      </a>
+      <a class="vcard" href="https://v.douyin.com/PAV2HvhqIzA/" target="_blank" rel="noopener" style="--c1:#6A4A1C;--c2:#1B140A" data-cover="jameson" data-cur="播放">
+        <span class="vcard__top"><span class="vcard__logo"><img src="images/brand-jameson.png" alt=""></span><span class="vcard__len">1:24</span></span>
+        <span class="vcard__b">尊美醇 · Jameson</span>
+        <span class="vcard__t">「标签太多？<wbr>那就试试<wbr>物理断电！」</span>
+        <span class="vcard__ft"><span class="vcard__play"><i aria-hidden="true">▶</i>观看</span><span class="vcard__pf vcard__pf--dy">抖音 ↗</span></span>
+      </a>
+      <a class="vcard" href="https://v.douyin.com/tOmEgQ5qRUk/" target="_blank" rel="noopener" style="--c1:#3F6FA8;--c2:#12233F" data-cover="apple2" data-brand-key="apple" data-cur="播放">
+        <span class="vcard__top"><span class="vcard__logo"><img src="images/brand-apple.png" alt=""></span><span class="vcard__len">1:29</span></span>
+        <span class="vcard__b">Apple · MacBook 触屏版</span>
+        <span class="vcard__t">「圣诞缓缓解冻中」</span>
+        <span class="vcard__ft"><span class="vcard__play"><i aria-hidden="true">▶</i>观看</span><span class="vcard__pf vcard__pf--dy">抖音 ↗</span></span>
+      </a>
+      <a class="vcard" href="https://v.douyin.com/OtDn7kohM2s/" target="_blank" rel="noopener" style="--c1:#454B52;--c2:#0E1012" data-cover="on" data-cur="播放">
+        <span class="vcard__top"><span class="vcard__logo"><span data-logo="on">On</span></span><span class="vcard__len">2:21</span></span>
+        <span class="vcard__b">昂跑 · On</span>
+        <span class="vcard__t">「小邓de神奇一天<wbr>（出差版）」</span>
+        <span class="vcard__ft"><span class="vcard__play"><i aria-hidden="true">▶</i>观看</span><span class="vcard__pf vcard__pf--dy">抖音 ↗</span></span>
+      </a>
+      <a class="vcard" href="https://www.xiaohongshu.com/discovery/item/6a637244000000000a03a73c?source=webshare&amp;xhsshare=pc_web&amp;xsec_token=ABdKpd-Hlj34gXygywjeBHa7I0_jNgRy95rnobTiWia7c=&amp;xsec_source=pc_share" target="_blank" rel="noopener" style="--c1:#7A3E28;--c2:#1E0F0A" data-cover="coach" data-cur="播放">
+        <span class="vcard__top"><span class="vcard__logo"><span data-logo="coach">COACH</span></span><span class="vcard__len">1:31</span></span>
+        <span class="vcard__b">Coach</span>
+        <span class="vcard__t">「上班哪有<wbr>不疯的？」</span>
+        <span class="vcard__ft"><span class="vcard__play"><i aria-hidden="true">▶</i>观看</span><span class="vcard__pf vcard__pf--xhs">小红书 ↗</span></span>
+      </a>
+      <a class="vcard" href="https://weixin.qq.com/sph/Avo0wsfIVb" target="_blank" rel="noopener" style="--c1:#3A3A46;--c2:#0A0A0D" data-cover="cadillac" data-cur="播放">
+        <span class="vcard__top"><span class="vcard__logo"><img src="images/brand-cadillac.png" alt=""></span><span class="vcard__len">1:11</span></span>
+        <span class="vcard__b">凯迪拉克 · Cadillac</span>
+        <span class="vcard__t">「自由，是你决定出发的那一刻！」</span>
+        <span class="vcard__ft"><span class="vcard__play"><i aria-hidden="true">▶</i>观看</span><span class="vcard__pf vcard__pf--sph">视频号 ↗</span></span>
+      </a>
+      <a class="vcard vcard--more" href="https://v.douyin.com/D9CfkiYyBo8/" target="_blank" rel="noopener" style="--c1:#5B4BB5;--c2:#2A2260" data-cur="去抖音">
+        <img class="vcard__doll sticker" src="images/doll-side.webp" alt="" loading="lazy">
+        <span class="vcard__b">242.2W 粉丝</span>
+        <span class="vcard__t">更多动态，<wbr>去抖音主页</span>
+        <span class="vcard__ft"><span class="vcard__play"><i aria-hidden="true">↗</i>去抖音</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ENDING ============ -->
+<section class="sec ending" id="ending" data-sub="why no why">
+  <div class="ending__bg" aria-hidden="true"></div>
+  <div class="cloud-edge cloud-edge--down" style="--c:#F3EEF8" aria-hidden="true"></div>
+  <div class="ending__in">
+    <div>
+      <span class="pill"><span class="hrt"></span>Ending · 第25小时</span>
+      <div class="chapter-title"><h2 class="tit"><img class="title-art" width="3864" height="1500" src="images/lettering/end.svg" alt="下班了。"></h2><img class="signature" width="4542" height="1500" src="images/lettering/end-en.svg" alt="Clock Out"></div>
+      <p class="ending__sub it">See you in the 25th hour.</p>
+      <div class="ending__btns">
+        <button class="big-btn" type="button" data-copy="@Jersey.zip">复制抖音号 @Jersey.zip</button>
+        <button class="big-btn big-btn--lav" type="button" id="replay">↺ 再玩一次</button>
+      </div>
+      <a class="dm" href="https://v.douyin.com/D9CfkiYyBo8/" target="_blank" rel="noopener">商务联系 · 前往抖音私信 ↗</a>
+      <ul class="ending__biz" id="bizList" hidden></ul>
+      <a class="ending__egg" href="#bonus">↓ 彩蛋 · 下面还有一个隐藏关卡</a>
+    </div>
+
+    <div class="credits" id="contact-roll" aria-label="联系方式与制作名单">
+      <div class="credits__roll">
+        <div class="cr cr--logo"><b class="stk stk--red">毒蘑菇</b></div>
+        <div class="cr"><small>Artist 艺人</small><b>邓泽西 Jersey Deng</b></div>
+        <div class="cr"><small>Business 商务联系</small><b>@Jersey.zip</b></div>
+        <div class="cr"><small>Studio 工作室</small><b>Jersey Deng Studio · 北京</b></div>
+        <div class="cr"><small>Douyin 抖音</small><b>242.2W 粉丝</b></div>
+        <div class="cr"><small>RED 小红书</small><b>84.7W 粉丝</b></div>
+        <div class="cr"><small>bilibili</small><b>65.2W 粉丝</b></div>
+        <div class="cr"><small>Kuaishou 快手</small><b>72.9W 粉丝</b></div>
+        <div class="cr"><small>Special Guests 特别出演</small><b>毒蘑菇 ×8 · 未归档 ×1</b></div>
+        <div class="cr"><small>Player 玩家</small><b>Nº33</b></div>
+        <div class="cr"><small>Album</small><b>GO JERSEY GO · 2026</b></div>
+        <div class="cr"><small>Tour</small><b>我在第25小时开启</b></div>
+        <div class="cr"><small>Thanks</small><b>以及每一个没有魔法的麻瓜</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BONUS — easter egg, the bestiary ============ -->
+<section class="bonus" id="bonus" data-sub="毒蘑菇　长得茂密">
+  <div class="bonus__gate" id="bonusGate">
+    <img class="bonus__eggimg sticker" src="images/s04.webp" alt="单头菇">
+    <span class="pill"><span class="hrt"></span>BONUS · 彩蛋</span>
+    <h2 class="bonus__t stk stk--teal" data-split>隐藏关卡</h2>
+    <p class="bonus__d">通关之后，森林里的毒蘑菇还在等你。</p>
+    <button class="big-btn" id="unlockBonus" type="button">解锁彩蛋
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+
+  <div class="arena" id="arena">
+    <div class="head head--c" style="position:relative;z-index:2">
+      <span class="head__stage">Bonus Stage · Boss Rush</span>
+      <h2 class="head__ttl stk stk--red" data-split>毒蘑菇图鉴</h2>
+      <span class="head__en it">点一只，听听它怎么说。</span>
+    </div>
+
+    <div class="arena__stage" id="arenaStage">
+      <div class="floor" aria-hidden="true"></div>
+      <div class="plants" id="plants" aria-hidden="true"></div>
+      <div class="arena__top">
+        <div class="boss"><span class="boss__burst">BOSS!</span><span class="boss__hp"><i id="bossHp"></i></span></div>
+        <div class="score">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 13C2.5 6.5 7.5 3 12 3s9.5 3.5 9.5 10z"/><path d="M9.2 14.5h5.6L14 21h-4z"/></svg>
+          <span>已收录 <b id="score">0 / 9</b></span>
+        </div>
+      </div>
+      <div class="troop" id="troop"></div>
+
+      <div class="dlg" id="dlg">
+        <div class="dlg__face"><img class="sticker" id="dlgFace" src="images/s04c.webp" alt=""></div>
+        <div class="dlg__tag"><span class="pill"><span class="hrt"></span><span id="dlgName">单头菇</span></span></div>
+        <p class="dlg__txt" id="dlgTxt">「什么时候谈？」</p>
+        <p class="dlg__meta" id="dlgMeta">Nº04 · Soliceps hians · 毒性 ★★☆☆☆</p>
+        <div class="dlg__btns">
+          <button class="pill" data-act="save" type="button"><span class="hrt"></span>Save</button>
+          <button class="pill" data-act="skip" type="button"><span class="hrt"></span>Skip</button>
+          <button class="pill" data-act="auto" type="button"><span class="hrt"></span>Auto</button>
+          <button class="pill" data-act="back" type="button"><span class="hrt"></span>Back</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="arena__cta">
+      <p class="arena__done" id="arenaDone" role="status" hidden>图鉴收录完成，今晚可以下班了。</p>
+      <button class="big-btn" id="openTome" type="button">
+        翻开完整图鉴
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<div class="foot-wrap">
+  <footer class="foot">
+    <ul class="foot__soc" aria-label="关注邓泽西">
+      <li><a class="pill" href="https://v.douyin.com/D9CfkiYyBo8/" target="_blank" rel="noopener" data-cur="去抖音"><span class="hrt"></span>抖音</a></li>
+      <li><a class="pill" href="https://xhslink.com/o/950huFdzbRw" target="_blank" rel="noopener" data-cur="去小红书"><span class="hrt"></span>小红书</a></li>
+      <li><a class="pill" href="https://b23.tv/uKcrLhS" target="_blank" rel="noopener" data-cur="去哔哩哔哩"><span class="hrt"></span>哔哩哔哩</a></li>
+      <li><a class="pill" href="https://v.kuaishou.com/JR2dJDNY" target="_blank" rel="noopener" data-cur="去快手"><span class="hrt"></span>快手</a></li>
+      <li><a class="pill" href="https://music.163.com/album?id=370794643" target="_blank" rel="noopener" data-cur="去听"><span class="hrt"></span>网易云音乐</a></li>
+    </ul>
+    <div class="foot__row">
+      <span>© 2026 邓泽西 Jersey Deng · Jersey Deng Studio</span>
+      <span class="foot__clock">现在时刻 <b id="clock">25:00:00</b></span>
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备18036701号-2</a>
+    </div>
+  </footer>
+</div>
+
+</main>
+<dialog id="filmDialog" aria-labelledby="filmLabel">
+  <div class="filmbar"><strong id="filmLabel"></strong><button type="button" autofocus>关闭 ×</button></div>
+  <video controls playsinline preload="none"></video>
+  <div class="filmbar"><span id="filmName"></span><a target="_blank" rel="noopener"></a></div>
+</dialog>
+
+<!-- ============ TOME (full bestiary overlay) ============ -->
+<div class="tome" id="tome" role="dialog" aria-modal="true" aria-labelledby="tomeTitle" aria-hidden="true">
+  <div class="tome__book">
+    <div class="tome__bar">
+      <h2 class="stk stk--red" id="tomeTitle">毒蘑菇图鉴</h2>
+      <button class="pill" id="tomeClose" type="button"><span class="hrt"></span>合上 <kbd>ESC</kbd></button>
+    </div>
+    <div class="tome__l">
+      <div class="tome__plate">
+        <span class="tome__no" id="tNo">Nº04 / 08</span>
+        <img class="sticker" id="tImg" src="images/s01.webp" alt="">
+      </div>
+      <div class="tome__grid" id="tGrid"></div>
+    </div>
+    <div class="tome__r">
+      <h3 class="tome__name stk" id="tName">独眼菇</h3>
+      <p class="tome__latin it" id="tLatin">Monoculus unoculus</p>
+      <p class="tome__desc" id="tDesc"></p>
+      <dl class="tome__data">
+        <div><dt>毒性</dt><dd id="tTox"></dd></div>
+        <div><dt>出没</dt><dd id="tHab"></dd></div>
+        <div><dt>习性</dt><dd id="tBeh"></dd></div>
+        <div><dt>好感度</dt><dd id="tLove"></dd></div>
+      </dl>
+      <p class="tome__line" id="tLine"></p>
+      <p class="tome__warn"><b>⚠ 危险提示</b><span id="tWarn"></span></p>
+    </div>
+  </div>
+</div>
+
+<!-- ============ LIGHTBOX (photo viewer, shared by 演出 and 美丽照片) ============ -->
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="查看大图" aria-hidden="true">
+  <img class="lbx__img" id="lbxImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+  <p class="lbx__cap" aria-live="polite"><span id="lbxCap"></span><b id="lbxNo"></b></p>
+  <button class="pill lbx__x" id="lbxClose" type="button"><span class="hrt"></span>合上 <kbd>ESC</kbd></button>
+  <button class="lbx__nav lbx__nav--p" id="lbxPrev" type="button" aria-label="上一张">‹</button>
+  <button class="lbx__nav lbx__nav--n" id="lbxNext" type="button" aria-label="下一张">›</button>
+</div>
+
+<!-- small status message, e.g. 已复制 -->
+<div class="tip" id="tip" role="status" aria-live="polite"></div>
+
+<!-- ============ SHOW MODAL (live photos & videos) ============ -->
+<div class="show" id="showModal" role="dialog" aria-modal="true" aria-labelledby="showTitle" aria-hidden="true">
+  <div class="show__box">
+    <div class="show__head">
+      <span class="pill" id="showTag"><span class="hrt"></span>Live</span>
+      <h3 id="showTitle">演出</h3>
+      <button class="pill" id="showClose" type="button"><span class="hrt"></span>合上 <kbd>ESC</kbd></button>
+    </div>
+    <div class="show__grid">
+      <aside class="show__side">
+        <button class="show__poster" id="showPoster" type="button" aria-label="查看海报大图" data-cur="看大图"></button>
+        <div class="show__info">
+          <div class="show__meta" id="showMeta"></div>
+          <p class="show__desc" id="showDesc"></p>
+          <button type="button" class="lineup-link" id="showLineup" hidden>查看阵容海报 ↗</button>
+          <div class="show__jump" id="showJump"><button type="button" data-jump="showPhotosWrap">现场照片</button><button type="button" data-jump="showVideosWrap">现场视频 ↓</button></div>
+        </div>
+      </aside>
+      <div class="show__main" id="showMain">
+        <div id="showPhotosWrap">
+          <p class="show__sec">现场照片 · Photos</p>
+          <div class="show__photos" id="showPhotos"></div>
+        </div>
+        <div id="showVideosWrap">
+          <p class="show__sec">现场视频 · Videos</p>
+          <div class="show__vids" id="showVideos"></div>
+        </div>
+      </div>
+    </div>
+    <div class="show__nav">
+      <button type="button" id="showPrev"><small>‹ 上一场</small><b></b></button>
+      <button type="button" id="showNext"><small>下一场 ›</small><b></b></button>
+    </div>
+  </div>
+</div>
+
+<script src="js/content.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
